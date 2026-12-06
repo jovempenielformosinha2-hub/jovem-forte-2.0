@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abrir GitHub</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #0d1117;
+      color: #e6edf3;
+    }
+    .card {
+      text-align: center;
+      padding: 2rem;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      background: #161b22;
+      max-width: 380px;
+      width: 90%;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.75rem 1.25rem;
+      border-radius: 8px;
+      background: #238636;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #2ea043;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>GitHub</h1>
+    <p>Acesse o GitHub diretamente pelo link ou botão abaixo.</p>
+
+    <!-- Link direto para o GitHub -->
+    <a class="btn" href="https://github.com" target="_blank" rel="noopener noreferrer">
+      Abrir GitHub
+    </a>
+  </main>
+
+  <script>
+    // Exemplo opcional caso queira abrir o GitHub via código/evento:
+    function abrirGitHub(url = "https://github.com", novaAba = true) {
+      if (novaAba) {
+        window.open(url, "_blank", "noopener,noreferrer");
+      } else {
+        window.location.assign(url);
+      }
+    }
+  </script>
+</body>
+</html>
